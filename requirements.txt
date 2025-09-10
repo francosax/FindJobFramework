@@ -1,0 +1,8 @@
+#Dipendenze per il progetto FindJobFramework
+Scrapy
+scrapy-playwright
+pandas
+torch
+tkintermaster
+sentence-transformers
+
