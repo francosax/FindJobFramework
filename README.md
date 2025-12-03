@@ -1,7 +1,7 @@
-FindJobFramework - Scraper Avanzato con Scrapy
+# FindJobFramework - Scraper Avanzato con Scrapy
 Questo progetto utilizza un framework professionale (Scrapy + Playwright) per ottenere la massima precisione ed efficacia nello scraping di annunci di lavoro.
 
-Architettura e Vantaggi
+## Architettura e Vantaggi
 Framework Specializzato: Scrapy è costruito appositamente per lo scraping su larga scala.
 
 Spider Dedicati: Un "bot" ottimizzato per ogni sito target.
@@ -10,7 +10,7 @@ Pipeline di Elaborazione: I dati vengono puliti, analizzati e salvati in modo st
 
 Utilizzo del Profilo Browser Reale: Per bypassare i blocchi di sicurezza più avanzati, lo scraper utilizza il tuo profilo Google Chrome esistente, rendendo l'attività indistinguibile dalla normale navigazione.
 
-Struttura del Progetto
+## Struttura del Progetto
 /FindJobFramework/
 |-- scrapy.cfg
 |-- run_scraper.py
@@ -24,8 +24,8 @@ Struttura del Progetto
 |-- FindJobFramework.db
 |-- README.md
 
-Come Avviare il Progetto (Configurazione Iniziale)
-Passaggio 1: Trova e Configura il Tuo Profilo Chrome
+## Come Avviare il Progetto (Configurazione Iniziale)
+### Passaggio 1: Trova e Configura il Tuo Profilo Chrome
 Questa operazione va fatta una sola volta ed è FONDAMENTALE.
 
 Chiudi completamente Google Chrome. Assicurati che non ci siano processi in background.
@@ -44,7 +44,7 @@ Incolla il percorso che hai copiato nella variabile user_data_dir, facendo atten
 
 Accedi a LinkedIn: Apri Google Chrome normalmente e assicurati di aver effettuato l'accesso a LinkedIn. Poi chiudi di nuovo Chrome.
 
-Passaggio 2: Esecuzione dello Scraper
+### Passaggio 2: Esecuzione dello Scraper
 Prepara l'Ambiente: Crea e attiva un ambiente virtuale e installa le dipendenze:
 
 pip install -r requirements.txt
